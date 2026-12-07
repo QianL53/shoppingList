@@ -1,0 +1,61 @@
+body {
+    width: 480px;
+    margin: 0 auto;
+    padding: 24px 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+
+
+
+.input-button-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#input-el {
+    margin: 8px;
+    padding: 10px 16px;
+    line-height: 120%;
+
+}
+
+#input-el::placeholder {
+    color: #bababa;
+}
+
+button {
+    padding: 10px 16px;
+    background-color: #007AFF;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    width: 174px;
+}
+ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+    padding: 0;
+}
+.shopping-item {
+    margin: 4px 0;
+    padding: 10px 16px;
+    background-color:#D9EBFF;
+    border: none;
+    border-radius: 4px;
+    text-align: left;
+    width: 160px;
+
+}
+
+#message-el {
+    color: #c62828;
+    font-size: 12px;
+    line-height: 120%;
+    margin-top: 8px;
+}
